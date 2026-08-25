@@ -1,0 +1,63 @@
+/* =====================================================================================================================
+                            SELECCIONA EL CUERPO DE LA PAGINA
+======================================================================================================================*/
+body {
+
+    margin : 0; /* Elimina el margen predeterminado del cuerpo */
+
+    /* Establece la altura minima igual al alto de la pantalla */
+
+    min-height: 100vh;
+    
+    /*Convierte el body en un contenedor flex, esto nos permite acomodar su contenido*/
+
+    display: flex;
+
+    justify-content: center; /* Centra horizontalmente el contenido */
+    align-items: center; /* Centra verticalmente el contenido */
+    background-color: #101827; /* Color de fondo de la página */
+    color: white; /* Color del texto */
+    font-family: Arial, sans-serif; /* Fuente del texto */
+}
+
+/* =====================================================================================================================
+                            SELECCIONA EL CONTENEDOR PRINCIPAL DE LA PAGINA 
+======================================================================================================================*/
+
+main {
+    
+    background-color: #1E293B; /* Color de fondo del contenedor principal */
+    padding: 40px; /* Espaciado interno del contenedor */
+    border-radius: 16px; /* Bordes redondeados del contenedor */    
+    text-align: center; /* Alinea el texto al centro */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4); /* Sombra del contenedor */
+}
+
+/* =====================================================================================================================
+                            SELECCIONA EL ELEMENTO QUE TIENE EL id="reloj".
+======================================================================================================================*/
+
+#reloj {
+
+    display: block; /* Convierte el elemento en un contenedor flex */
+    font-size: 48px; /* Tamaño de la fuente del reloj */
+    font-weight: bold; /* Grosor de la fuente del reloj */
+    margin-bottom: 20px; /* Espaciado inferior del reloj */
+    font-variant-numeric: tabular-nums; /* Alinea los números del reloj */
+    color: #38bdf8  ; /* Color del texto del reloj */
+
+}
+
+.logo {
+
+    width: 140px; /* Ancho de la imagen */
+    height: auto; /* Altura automática para mantener la proporción */
+    margin-bottom: 15px; /* Espaciado inferior de la imagen */
+}
+
+.titulo {
+    font-size: 36px; /* Tamaño de la fuente del título principal */
+    font-weight: bold; /* Grosor de la fuente del título principal */
+    margin-top: 0; /* Espaciado superior del título principal */
+    color: #f97316; /* Color del texto del título principal */
+}
